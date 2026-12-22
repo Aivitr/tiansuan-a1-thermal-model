@@ -1,0 +1,61 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.10.1"
+  },
+  "sha256": {
+    "data/model_sources.json": "1cf0e4553a2f29122854d5481f28e9a2c497d80fb346a45814eabd6715ec0a3d",
+    "data/experiment_config.json": "8a8d49afd55c480b06b0225bbd658b8d097d6dc3f009fd32fb57a0188c308500",
+    "pyproject.toml": "47feb7bc77faf221927b6dcf1d23e56f0a5892848bf30e2313760d89fe66d550",
+    "uv.lock": "29e76191d7e82d005ab081bc0337282c440d32e483cf9e179188b4ee7da34f59",
+    "a1/__init__.py": "204ff495749825c761f64c25b6462c3dee85bc6bfb8c26ea05b9559d29d4c764",
+    "a1/clean.py": "270191c1f7f7eae38a8a97db55bcac0a22ce6ac5868de323537b4a6db7e5823c",
+    "a1/cli.py": "b780dca24683a57f451680f0534552027541003cc762c2c88508ea0f900d71f4",
+    "a1/evaluate.py": "26bbecddf7d0578499ebf183f0545fd64e7fc53f398e0b1ced39307529ab9332",
+    "a1/model.py": "6395b2ef4a7924bb624c9815e4960c52d13a0a8ea8ee1810388c458ea9cb86c1",
+    "a1/plot.py": "6d065847eefe55e8d42b91b1e0e6912823d2dd25f751044244abd583b15743d7",
+    "a1/report.py": "34d493d5f1ec0dd1e8627d05e7c29d647b31cf1a6342f47d69dfd238d1f2133a",
+    "a1/sources.py": "22bd15ff4f69f748d100b03101d2ede1f0a23af66c006b711cf3633a75a7b527"
+  },
+  "config": {
+    "min_samples_per_minute": 54,
+    "horizons_minutes": [
+      5,
+      15,
+      30,
+      60
+    ],
+    "forecast_stride_minutes": 5,
+    "pi_task_edges": [
+      0.4,
+      0.7,
+      1.0
+    ],
+    "devices": {
+      "ATLAS_B": {
+        "nominal_voltage_v": 12.1,
+        "current_column": "I_Atlas200DK-B",
+        "surface_column": "ATLAS_B_TEMP",
+        "chip_threshold_c": null,
+        "chip_threshold_source": null
+      },
+      "PI_A": {
+        "nominal_voltage_v": 5.1,
+        "current_column": "I_Pi-A",
+        "surface_column": "PI_A_TEMP",
+        "chip_threshold_c": 80.0,
+        "chip_threshold_source": "https://arxiv.org/html/2401.03435#S3.SS2"
+      }
+    }
+  },
+  "artifacts": {
+    "telemetry_minutes.csv": "d0e71330c60a51b8b4628a9eb27d0eae6e604acee52966f9a9d2f86070774c00",
+    "data_audit.json": "9b05c019d0b701561c6594a982b656fafe82d39dd0e46f4329ea8d7d5617081e",
+    "telemetry_seconds.csv.gz": "eecf6abae28896bf78dd4f7f3ba5d26805ad30a28449520eebe06b730779dbb1",
+    "models.json": "7206bd8953312bb6a743fe8f4a39dc88903900a9be1396be42cb790bc06e8757"
+  },
+  "randomness": "none"
+}

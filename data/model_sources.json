@@ -1,0 +1,156 @@
+{
+  "repository": "https://github.com/OPEN-TianSuan/MobiCom24-SatelliteCOTS",
+  "revision": "951b41521351d535b7c2354916d9c4991602e8c7",
+  "experiments": [
+    {
+      "id": "EX2_200B_Sun_LOW_1T_180",
+      "device": "ATLAS_B",
+      "workload": "LOW/1T",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_LOW_1T_180.csv",
+        "sha256": "ab955cbc9d221c59d177579d0a6b1e2f9109c711543dc07406d831111b02e702"
+      },
+      "tasks": {
+        "path": "Temperature-Overheating/Data/sat_atlas_infer/200B_Sun_LOW_1T_180.json",
+        "sha256": "b88cf757ea36a57d51eaafe4127ecddf12d32e2e97662cda59064acdd231d9ab"
+      }
+    },
+    {
+      "id": "EX2_200B_Sun_LOW_4T_180",
+      "device": "ATLAS_B",
+      "workload": "LOW/4T",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_LOW_4T_180.csv",
+        "sha256": "b65d1d4d9fdd8232e685ebb6209b2ae5bdb776ae455c2645b81f4d429b5e970d"
+      }
+    },
+    {
+      "id": "EX2_200B_Sun_MIDDLE_1T_180",
+      "device": "ATLAS_B",
+      "workload": "MIDDLE/1T",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_MIDDLE_1T_180.csv",
+        "sha256": "75b1f53573d531b450432297d1e1369e12900996e980f71adc674aad2bd354e6"
+      },
+      "tasks": {
+        "path": "Temperature-Overheating/Data/sat_atlas_infer/200B_Sun_MIDDLE_1T_180.json",
+        "sha256": "95f1e8754b71d8ce9946173f4d690972610b8b8bc1407d44cf99133cfbef8635"
+      }
+    },
+    {
+      "id": "EX2_200B_Sun_MIDDLE_4T_180",
+      "device": "ATLAS_B",
+      "workload": "MIDDLE/4T",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_MIDDLE_4T_180.csv",
+        "sha256": "5df45ab2d7d1a29e988271f22652ac66fe6832e26463a64fcacec347ce770f95"
+      }
+    },
+    {
+      "id": "EX2_200B_Sun_HIGH_1T_180",
+      "device": "ATLAS_B",
+      "workload": "HIGH/1T",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_HIGH_1T_180.csv",
+        "sha256": "a583af284835320670ef6cf6489e0bd62e9ecd3c74c5b690cb1e9e4775abc844"
+      },
+      "tasks": {
+        "path": "Temperature-Overheating/Data/sat_atlas_infer/200B_Sun_HIGH_1T_180.json",
+        "sha256": "21cf2321e90521de902ec2859f5056c57cfce17db7545f2590fb85b958254a60"
+      }
+    },
+    {
+      "id": "EX2_200B_Sun_HIGH_4T_180",
+      "device": "ATLAS_B",
+      "workload": "HIGH/4T",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_HIGH_4T_180.csv",
+        "sha256": "97941fd4a879b123b9732ab189583f8ebfcfc6bf85ba34291791944937464c66"
+      }
+    },
+    {
+      "id": "EX2_200B_Sun_FULL_1T_180",
+      "device": "ATLAS_B",
+      "workload": "FULL/1T",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_FULL_1T_180.csv",
+        "sha256": "573661a84574096411c75ffb6d8f4e18218137b9ae843d2e4cee17e1d033927f"
+      },
+      "tasks": {
+        "path": "Temperature-Overheating/Data/sat_atlas_infer/200B_Sun_FULL_1T_180.json",
+        "sha256": "6d3e3380a33317f78aea81d8f00af4df14d8c61b71476cb82476fb8e4c68460b"
+      }
+    },
+    {
+      "id": "EX2_200B_Sun_FULL_4T_180",
+      "device": "ATLAS_B",
+      "workload": "FULL/4T",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_FULL_4T_180.csv",
+        "sha256": "65d77771ea5251451f08504b301bfaff6683ac3b9c54905178fa98ac566e3983"
+      }
+    },
+    {
+      "id": "EX2_PiA_Sun_1C_StressTest_180",
+      "device": "PI_A",
+      "workload": "stress/1C",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_pi_stress_and_infer/EX2_PiA_Sun_1C_StressTest_180.csv",
+        "sha256": "a6bf9c7bb66246c73826b61eb1c2a489d82b10d365c801d0ad2c7853e0c03114"
+      }
+    },
+    {
+      "id": "EX2_PiA_Sun_2C_StressTest_180",
+      "device": "PI_A",
+      "workload": "stress/2C",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_pi_stress_and_infer/EX2_PiA_Sun_2C_StressTest_180.csv",
+        "sha256": "9e39c5f332b81d1ca58778e5256e4fea9eba54ada45d442d70a8510eceec73e4"
+      }
+    },
+    {
+      "id": "EX2_PiA_Sun_3C_StressTest_180",
+      "device": "PI_A",
+      "workload": "stress/3C",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_pi_stress_and_infer/EX2_PiA_Sun_3C_StressTest_180.csv",
+        "sha256": "b23b8ed0d840313ee8e9ac7b6d7532c0071a86866263a4287d7f86f813d3497c"
+      }
+    },
+    {
+      "id": "EX2_PiA_Sun_4C_StressTest_180",
+      "device": "PI_A",
+      "workload": "stress/4C",
+      "series": "figure3",
+      "telemetry": {
+        "path": "Temperature-Power-Variations/Data/sat_pi_stress_and_infer/EX2_PiA_Sun_4C_StressTest_180.csv",
+        "sha256": "ed1b726246066e7c65dcf0d823cb2e19c798e5c645b747c2334e9f0c5f1f36de"
+      }
+    },
+    {
+      "id": "sat_pi_sun_infer_180",
+      "device": "PI_A",
+      "workload": "image_inference",
+      "series": "figure4",
+      "telemetry": {
+        "path": "Temperature-Overheating/Data/pi_sun_infer/sat_pi_sun_infer_180.csv",
+        "sha256": "c2032490c0d7534a734bcfe4c180691982864cbcc38ad5d0ac6c1a03701d37bf"
+      },
+      "tasks": {
+        "path": "Temperature-Overheating/Data/pi_sun_infer/sat_pi_sun_Infer_180.json",
+        "sha256": "16e2791ac3033b771668d736f606b7ed263d2b2a24e52c58185ae948436f952c"
+      }
+    }
+  ]
+}

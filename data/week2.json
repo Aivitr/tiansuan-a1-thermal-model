@@ -1,0 +1,6 @@
+{
+  "experiment": "EX2_200B_Sun_FULL_1T_180",
+  "train_end_utc": "2023-06-29T05:30:00Z",
+  "horizon_s": 300,
+  "min_samples_per_minute": 54
+}

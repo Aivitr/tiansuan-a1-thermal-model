@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/OPEN-TianSuan/MobiCom24-SatelliteCOTS",
+  "revision": "951b41521351d535b7c2354916d9c4991602e8c7",
+  "files": {
+    "satellite": {
+      "path": "Temperature-Power-Variations/Data/sat_atlas_infer/EX2_200B_Sun_FULL_1T_180.csv",
+      "sha256": "573661a84574096411c75ffb6d8f4e18218137b9ae843d2e4cee17e1d033927f"
+    },
+    "tasks": {
+      "path": "Temperature-Overheating/Data/sat_atlas_infer/200B_Sun_FULL_1T_180.json",
+      "sha256": "6d3e3380a33317f78aea81d8f00af4df14d8c61b71476cb82476fb8e4c68460b"
+    },
+    "ground": {
+      "path": "Temperature-Power-Variations/Data/gnd_atlas_infer/atlas_infer_full_od1.csv",
+      "sha256": "59b535533c2dea492b9e0e4121bbd08f246662ef245ad17fcdea6ee0f3fa703f"
+    }
+  }
+}

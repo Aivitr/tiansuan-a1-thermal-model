@@ -1,0 +1,22 @@
+{
+  "min_samples_per_minute": 54,
+  "horizons_minutes": [5, 15, 30, 60],
+  "forecast_stride_minutes": 5,
+  "pi_task_edges": [0.4, 0.7, 1.0],
+  "devices": {
+    "ATLAS_B": {
+      "nominal_voltage_v": 12.1,
+      "current_column": "I_Atlas200DK-B",
+      "surface_column": "ATLAS_B_TEMP",
+      "chip_threshold_c": null,
+      "chip_threshold_source": null
+    },
+    "PI_A": {
+      "nominal_voltage_v": 5.1,
+      "current_column": "I_Pi-A",
+      "surface_column": "PI_A_TEMP",
+      "chip_threshold_c": 80.0,
+      "chip_threshold_source": "https://arxiv.org/html/2401.03435#S3.SS2"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "upstream_revision": "951b41521351d535b7c2354916d9c4991602e8c7",
+  "environment": {
+    "python": "3.12.3",
+    "pandas": "2.2.3",
+    "numpy": "2.5.5",
+    "matplotlib": "3.10.1"
+  },
+  "raw_telemetry_rows": 16930,
+  "cleaned_rows": 16930,
+  "nominal_sample_interval_s": 1,
+  "observed_interval_counts_s": {
+    "1": 16929
+  },
+  "start_utc": "2023-06-29T02:58:23Z",
+  "end_utc": "2023-06-29T07:40:32Z",
+  "missing_telemetry_rows": 0,
+  "missing_chip_temperature_rows": 0,
+  "missing_surface_temperature_rows": 8465,
+  "missing_current_rows": 0,
+  "zero_current_rows": 59,
+  "task_log_records": 4098,
+  "task_records_matching_first_sample_index": 4098,
+  "figure_orbit_rows": 8001,
+  "figure_ground_rows": 16101
+}

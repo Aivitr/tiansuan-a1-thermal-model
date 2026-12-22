@@ -1,0 +1,238 @@
+[
+  {
+    "experiment_id": "EX2_200B_Sun_LOW_1T_180",
+    "device": "ATLAS_B",
+    "workload": "LOW/1T",
+    "observed_seconds": 16632,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8318,
+    "missing_current": 0,
+    "zero_current": 0,
+    "observed_intervals_s": {
+      "1": 16631
+    },
+    "start_utc": "2023-06-21T00:35:10+00:00",
+    "end_utc": "2023-06-21T05:12:21+00:00",
+    "task_records": 1846,
+    "timestamped_task_records": 1846,
+    "timestamped_task_index_matches": 1846,
+    "usable_minutes": 276
+  },
+  {
+    "experiment_id": "EX2_200B_Sun_LOW_4T_180",
+    "device": "ATLAS_B",
+    "workload": "LOW/4T",
+    "observed_seconds": 16632,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8316,
+    "missing_current": 0,
+    "zero_current": 0,
+    "observed_intervals_s": {
+      "1": 16631
+    },
+    "start_utc": "2023-06-22T12:38:32+00:00",
+    "end_utc": "2023-06-22T17:15:43+00:00",
+    "usable_minutes": 276
+  },
+  {
+    "experiment_id": "EX2_200B_Sun_MIDDLE_1T_180",
+    "device": "ATLAS_B",
+    "workload": "MIDDLE/1T",
+    "observed_seconds": 16927,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8464,
+    "missing_current": 0,
+    "zero_current": 53,
+    "observed_intervals_s": {
+      "1": 16926
+    },
+    "start_utc": "2023-06-23T01:11:22+00:00",
+    "end_utc": "2023-06-23T05:53:28+00:00",
+    "task_records": 3242,
+    "timestamped_task_records": 3242,
+    "timestamped_task_index_matches": 3242,
+    "usable_minutes": 281
+  },
+  {
+    "experiment_id": "EX2_200B_Sun_MIDDLE_4T_180",
+    "device": "ATLAS_B",
+    "workload": "MIDDLE/4T",
+    "observed_seconds": 16926,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8464,
+    "missing_current": 0,
+    "zero_current": 12,
+    "observed_intervals_s": {
+      "1": 16925
+    },
+    "start_utc": "2023-06-26T13:49:47+00:00",
+    "end_utc": "2023-06-26T18:31:52+00:00",
+    "usable_minutes": 281
+  },
+  {
+    "experiment_id": "EX2_200B_Sun_HIGH_1T_180",
+    "device": "ATLAS_B",
+    "workload": "HIGH/1T",
+    "observed_seconds": 16929,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8465,
+    "missing_current": 0,
+    "zero_current": 42,
+    "observed_intervals_s": {
+      "1": 16928
+    },
+    "start_utc": "2023-07-05T01:36:02+00:00",
+    "end_utc": "2023-07-05T06:18:10+00:00",
+    "task_records": 3279,
+    "timestamped_task_records": 3279,
+    "timestamped_task_index_matches": 3279,
+    "usable_minutes": 282
+  },
+  {
+    "experiment_id": "EX2_200B_Sun_HIGH_4T_180",
+    "device": "ATLAS_B",
+    "workload": "HIGH/4T",
+    "observed_seconds": 16633,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8316,
+    "missing_current": 0,
+    "zero_current": 1,
+    "observed_intervals_s": {
+      "1": 16632
+    },
+    "start_utc": "2023-06-28T01:52:54+00:00",
+    "end_utc": "2023-06-28T06:30:06+00:00",
+    "usable_minutes": 277
+  },
+  {
+    "experiment_id": "EX2_200B_Sun_FULL_1T_180",
+    "device": "ATLAS_B",
+    "workload": "FULL/1T",
+    "observed_seconds": 16930,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8465,
+    "missing_current": 0,
+    "zero_current": 59,
+    "observed_intervals_s": {
+      "1": 16929
+    },
+    "start_utc": "2023-06-29T02:58:23+00:00",
+    "end_utc": "2023-06-29T07:40:32+00:00",
+    "task_records": 4098,
+    "timestamped_task_records": 4098,
+    "timestamped_task_index_matches": 4098,
+    "usable_minutes": 281
+  },
+  {
+    "experiment_id": "EX2_200B_Sun_FULL_4T_180",
+    "device": "ATLAS_B",
+    "workload": "FULL/4T",
+    "observed_seconds": 16923,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8462,
+    "missing_current": 0,
+    "zero_current": 47,
+    "observed_intervals_s": {
+      "1": 16922
+    },
+    "start_utc": "2023-06-30T13:27:15+00:00",
+    "end_utc": "2023-06-30T18:09:17+00:00",
+    "usable_minutes": 281
+  },
+  {
+    "experiment_id": "EX2_PiA_Sun_1C_StressTest_180",
+    "device": "PI_A",
+    "workload": "stress/1C",
+    "observed_seconds": 16588,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8294,
+    "missing_current": 0,
+    "zero_current": 1,
+    "observed_intervals_s": {
+      "1": 16587
+    },
+    "start_utc": "2023-06-13T12:16:56+00:00",
+    "end_utc": "2023-06-13T16:53:23+00:00",
+    "usable_minutes": 276
+  },
+  {
+    "experiment_id": "EX2_PiA_Sun_2C_StressTest_180",
+    "device": "PI_A",
+    "workload": "stress/2C",
+    "observed_seconds": 16590,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8392,
+    "missing_current": 0,
+    "zero_current": 0,
+    "observed_intervals_s": {
+      "1": 16589
+    },
+    "start_utc": "2023-06-14T00:48:46+00:00",
+    "end_utc": "2023-06-14T05:25:15+00:00",
+    "usable_minutes": 276
+  },
+  {
+    "experiment_id": "EX2_PiA_Sun_3C_StressTest_180",
+    "device": "PI_A",
+    "workload": "stress/3C",
+    "observed_seconds": 16587,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8302,
+    "missing_current": 0,
+    "zero_current": 0,
+    "observed_intervals_s": {
+      "1": 16586
+    },
+    "start_utc": "2023-06-15T12:52:33+00:00",
+    "end_utc": "2023-06-15T17:28:59+00:00",
+    "usable_minutes": 276
+  },
+  {
+    "experiment_id": "EX2_PiA_Sun_4C_StressTest_180",
+    "device": "PI_A",
+    "workload": "stress/4C",
+    "observed_seconds": 16591,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8296,
+    "missing_current": 0,
+    "zero_current": 0,
+    "observed_intervals_s": {
+      "1": 16590
+    },
+    "start_utc": "2023-07-21T01:32:07+00:00",
+    "end_utc": "2023-07-21T06:08:37+00:00",
+    "usable_minutes": 275
+  },
+  {
+    "experiment_id": "sat_pi_sun_infer_180",
+    "device": "PI_A",
+    "workload": "image_inference",
+    "observed_seconds": 16591,
+    "missing_seconds": 0,
+    "missing_chip_temp": 0,
+    "missing_surface_temp": 8307,
+    "missing_current": 0,
+    "zero_current": 1,
+    "observed_intervals_s": {
+      "1": 16590
+    },
+    "start_utc": "2023-06-16T01:25:26+00:00",
+    "end_utc": "2023-06-16T06:01:56+00:00",
+    "task_records": 412,
+    "timestamped_task_records": 275,
+    "timestamped_task_index_matches": 275,
+    "usable_minutes": 276
+  }
+]
